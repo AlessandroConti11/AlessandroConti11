@@ -26,18 +26,21 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="mailto:ale.conti.1101@gmail.com" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proton.svg" height="40" alt="gmail logo"  />
+  <a href="mailto:ing.conti.alessandro@proton.me" target="_blank">
+    <img src="https://img.icons8.com/?size=100&id=Q8HkDlg5eBIc&format=png&color=000000" height="40" alt="proton"  />
   </a>
-  <a href="mailto:alessandro11.conti@mail.polimi.it" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" height="40" alt="microsoft-outlook logo"  />
-  </a>
+  <!-- <a href="mailto:alessandro11.conti@mail.polimi.it" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" height="40" alt="microsoft-outlook"  />
+  </a> -->
   <a href="https://t.me/Imperatore11" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" height="40" alt="telegram logo"  />
   </a>
-  <a href="https://discord.com/users/364668842049273860" target="_blank">
-    <img src="https://img.icons8.com/?size=100&id=30998&format=png&color=000000" alt="discord" height="40"/>
+  <a href="https://www.linkedin.com/in/alessandroconti11" target="_blank">
+    <img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000" alt="linkedin" height="40"/>
   </a>
+  <!-- <a href="https://discord.com/users/364668842049273860" target="_blank">
+    <img src="https://img.icons8.com/?size=100&id=30998&format=png&color=000000" alt="discord" height="40"/>
+  </a> -->
 </p>
 
 
