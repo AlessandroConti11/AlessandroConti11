@@ -17,9 +17,7 @@
   
 - 👨‍💻 All of my projects are available on my [GitHub page](https://github.com/AlessandroConti11).
 - 👨‍💻 My CV is available on my [website](https://alessandroconti11.github.io/cv/).
-
-- 📫 How to reach me **[ing.conti.alessandro@proton.me](mailto:ing.conti.alessandro@proton.me)** or **[alessandro11.conti@mail.polimi.it](mailto:alessandro11.conti@mail.polimi.it)**.
-
+<!-- - 📫 How to reach me **[ing.conti.alessandro@proton.me](mailto:ing.conti.alessandro@proton.me)** or **[alessandro11.conti@mail.polimi.it](mailto:alessandro11.conti@mail.polimi.it)**. -->
 - ⚡ Fun fact **I am an passionate Linux user.
   <br> Linux is incredibly user-friendly, but it has unique preferences when it comes to choosing its friends. This means that if you don't like working on Linux, it may not have chosen you as such yet.**
 
