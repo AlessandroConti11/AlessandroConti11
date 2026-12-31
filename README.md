@@ -64,6 +64,9 @@
 
   <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Sql_data_base_with_logo.svg" alt="sql" height="40"/> 
   <br>
+
+  <img src="images/Kong-Logomark.svg" alt="kong gateway" height="40"/> 
+  <br>
   
   <img src="https://img.icons8.com/?size=100&id=20906&format=png&color=000000" alt="git" height="40"/> 
   <img src="https://img.icons8.com/?size=100&id=AZOZNnY73haj&format=png&color=000000" alt="github" height="40"/>
